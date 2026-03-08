@@ -1,0 +1,1 @@
+from dailylog.permissions import dailog_permissions

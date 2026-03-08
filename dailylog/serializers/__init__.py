@@ -1,0 +1,1 @@
+from dailylog.serializers.dailylog_serializers import DailyLogSerializer
